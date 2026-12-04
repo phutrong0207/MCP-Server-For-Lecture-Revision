@@ -1,0 +1,1 @@
+# Lecture Notes MCP Server
