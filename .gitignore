@@ -2,5 +2,8 @@ venv/
 __pycache__/
 *.pyc
 .env
-notes/
+notes/*
+!notes/README.md
+.mcp.json
+CLAUDE.md
 chroma_db/
